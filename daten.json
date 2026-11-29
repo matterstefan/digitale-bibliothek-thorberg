@@ -11484,7 +11484,104 @@
         }
       ]
     },
-    "media": [],
+    "media": [
+      {
+        "id": 10770,
+        "order": 0,
+        "title": "Buchrücken des nachthorbergischen Einbands",
+        "source": "W 3 Rücken.jpeg",
+        "type": "image/jpeg",
+        "renderer": "file",
+        "original_url": null,
+        "alt": "Buchrücken des nachthorbergischen Einbands von Kippel W 3",
+        "file": "originale/kippel-w3-ruecken.jpeg",
+        "preview": "originale/kippel-w3-ruecken.jpeg"
+      },
+      {
+        "id": 10771,
+        "order": 1,
+        "title": "Vorderer Buchdeckel",
+        "source": "W 3 vorderer Buchdeckel.jpeg",
+        "type": "image/jpeg",
+        "renderer": "file",
+        "original_url": null,
+        "alt": "Vorderer Buchdeckel von Kippel W 3",
+        "file": "originale/kippel-w3-vorderer-buchdeckel.jpeg",
+        "preview": "originale/kippel-w3-vorderer-buchdeckel.jpeg"
+      },
+      {
+        "id": 10772,
+        "order": 2,
+        "title": "Vorderer Spiegel",
+        "source": "W 3 Spiegel vorne.jpeg",
+        "type": "image/jpeg",
+        "renderer": "file",
+        "original_url": null,
+        "alt": "Vorderer Spiegel von Kippel W 3",
+        "file": "originale/kippel-w3-spiegel-vorne.jpeg",
+        "preview": "originale/kippel-w3-spiegel-vorne.jpeg"
+      },
+      {
+        "id": 10773,
+        "order": 3,
+        "title": "Detail der Besitzvermerke",
+        "source": "W 3 Besitzeintrag Detail.jpeg",
+        "type": "image/jpeg",
+        "renderer": "file",
+        "original_url": null,
+        "alt": "Detail der Besitzvermerke von Kippel W 3",
+        "file": "originale/kippel-w3-besitzeintrag-detail.jpeg",
+        "preview": "originale/kippel-w3-besitzeintrag-detail.jpeg"
+      },
+      {
+        "id": 10774,
+        "order": 4,
+        "title": "Hinterer Spiegel",
+        "source": "W 3 Spiegel hinten.jpeg",
+        "type": "image/jpeg",
+        "renderer": "file",
+        "original_url": null,
+        "alt": "Hinterer Spiegel von Kippel W 3",
+        "file": "originale/kippel-w3-spiegel-hinten.jpeg",
+        "preview": "originale/kippel-w3-spiegel-hinten.jpeg"
+      },
+      {
+        "id": 10775,
+        "order": 5,
+        "title": "Vorderschnitt",
+        "source": "W 3 Schnitt aussen.jpeg",
+        "type": "image/jpeg",
+        "renderer": "file",
+        "original_url": null,
+        "alt": "Vorderschnitt von Kippel W 3",
+        "file": "originale/kippel-w3-schnitt-aussen.jpeg",
+        "preview": "originale/kippel-w3-schnitt-aussen.jpeg"
+      },
+      {
+        "id": 10776,
+        "order": 6,
+        "title": "Kopfschnitt",
+        "source": "W 3 Schnitt oben.jpeg",
+        "type": "image/jpeg",
+        "renderer": "file",
+        "original_url": null,
+        "alt": "Kopfschnitt von Kippel W 3",
+        "file": "originale/kippel-w3-schnitt-oben.jpeg",
+        "preview": "originale/kippel-w3-schnitt-oben.jpeg"
+      },
+      {
+        "id": 10777,
+        "order": 7,
+        "title": "Fussschnitt",
+        "source": "W 3 Schnitt unten.jpeg",
+        "type": "image/jpeg",
+        "renderer": "file",
+        "original_url": null,
+        "alt": "Fussschnitt von Kippel W 3",
+        "file": "originale/kippel-w3-schnitt-unten.jpeg",
+        "preview": "originale/kippel-w3-schnitt-unten.jpeg"
+      }
+    ],
     "omeka": "https://omeka.unibe.ch/api/items/7707"
   },
   {
