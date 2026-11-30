@@ -97,15 +97,18 @@ def parse_dimensions(values):
     text = values[0]["text"].strip()
     if not text:
         return "", None
-    parts = re.split(r"\s*[x×]\s*", text, flags=re.I)
-    if len(parts) == 3 and all(re.fullmatch(r"\d+(?:[,.]\d+)?", p) for p in parts):
-        nums = [float(p.replace(",", ".")) for p in parts]
+    number = r"\d+(?:[,.]\d+)?"
+    full_measurement = re.fullmatch(
+        rf"({number})\s*[x×]\s*({number})\s*[x×]\s*({number})(?:\s*cm)?", text, flags=re.I
+    )
+    if full_measurement:
+        nums = [float(part.replace(",", ".")) for part in full_measurement.groups()]
         if not all(0 < v <= 200 for v in nums):
             raise ValueError("Measurements out of plausible range")
         return text, nums
-    if re.fullmatch(r"\d+(?:[,.]\d+)?\s*cm\s*hoch", text, flags=re.I):
+    if re.fullmatch(rf"{number}\s*cm\s*hoch", text, flags=re.I):
         return text, None
-    raise ValueError("Measurements need height x width x depth (cm), or a documented height such as '38 cm hoch'")
+    raise ValueError("Use '42 x 31 x 9 cm', '42 x 31 x 9', or a documented height such as '38 cm hoch'")
 
 
 def literal_first(values):
