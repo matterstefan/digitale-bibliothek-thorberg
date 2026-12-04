@@ -10750,8 +10750,12 @@
     "bibliography": "Repertorium in opera Nicolai de Tudeschis des Antonio Corsetti, Lyon bei Nicolas de Benedictis 1510",
     "owner": "ZB Zürich",
     "shelfmark": "Gal Tz 2 | F",
-    "dimensions": "",
-    "dimension_values": null,
+    "dimensions": "43 x 30 x 7.5",
+    "dimension_values": [
+      43.0,
+      30.0,
+      7.5
+    ],
     "fields": {
       "bibo:owner": [
         {
@@ -10799,6 +10803,22 @@
           "text": "auf vorderem Spiegelblatt: \"Liber Cartusiensis in Torberg perveniens a confratre nostro Joanne Hurri de Thunis Anno 1514\"",
           "url": null,
           "label": "Description"
+        }
+      ],
+      "crm:P40_observed_dimension": [
+        {
+          "type": "literal",
+          "text": "43 x 30 x 7.5",
+          "url": null,
+          "label": "P40_observed_dimension"
+        }
+      ],
+      "crm:P65_shows_visual_item": [
+        {
+          "type": "literal",
+          "text": "der Einband mit Streicheisen und Stempeln (wären vermutlich mit Lindt zu identifizieren) ist vermutlich der Thorberger Einband (vgl. auch die Wurmlöcher); zwischen dem ersten und zweiten Bund Reste von roter Tinte, zwischen dem zweiten und dritten Abreibungen; durchgehen rubriziert und die wenigen Initialen koloriert; starker Wurmfrass",
+          "url": null,
+          "label": "P65_shows_visual_item"
         }
       ]
     },
