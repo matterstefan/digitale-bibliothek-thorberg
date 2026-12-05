@@ -10749,7 +10749,7 @@
     "marked_uncertain": false,
     "bibliography": "Repertorium in opera Nicolai de Tudeschis des Antonio Corsetti, Lyon bei Nicolas de Benedictis 1510",
     "owner": "ZB Zürich",
-    "shelfmark": "Gal Tz 2 | F",
+    "shelfmark": "Gal Tz 2",
     "dimensions": "43 x 30 x 7.5",
     "dimension_values": [
       43.0,
@@ -10768,7 +10768,7 @@
       "bibo:locator": [
         {
           "type": "literal",
-          "text": "Gal Tz 2 | F",
+          "text": "Gal Tz 2",
           "url": null,
           "label": "locator"
         }
@@ -10778,6 +10778,12 @@
           "type": "literal",
           "text": "Repertorium in opera Nicolai de Tudeschis des Antonio Corsetti, Lyon bei Nicolas de Benedictis 1510",
           "url": null,
+          "label": "content"
+        },
+        {
+          "type": "uri",
+          "text": null,
+          "url": "https://swisscollections.ch/Record/991159134029705501?sid=268853552",
           "label": "content"
         }
       ],
@@ -10803,6 +10809,12 @@
           "text": "auf vorderem Spiegelblatt: \"Liber Cartusiensis in Torberg perveniens a confratre nostro Joanne Hurri de Thunis Anno 1514\"",
           "url": null,
           "label": "Description"
+        },
+        {
+          "type": "literal",
+          "text": "laut Katalog aus der Sammlung von J. J. Simler",
+          "url": null,
+          "label": "description"
         }
       ],
       "crm:P40_observed_dimension": [
@@ -10816,7 +10828,7 @@
       "crm:P65_shows_visual_item": [
         {
           "type": "literal",
-          "text": "der Einband mit Streicheisen und Stempeln (wären vermutlich mit Lindt zu identifizieren) ist vermutlich der Thorberger Einband (vgl. auch die Wurmlöcher); zwischen dem ersten und zweiten Bund Reste von roter Tinte, zwischen dem zweiten und dritten Abreibungen; durchgehen rubriziert und die wenigen Initialen koloriert; starker Wurmfrass",
+          "text": "der Einband mit Streicheisen und Stempeln (wären wohl mit Lindt zu identifizieren) ist vermutlich der Thorberger Einband (vgl. auch die Wurmlöcher); zwischen dem ersten und zweiten Bund Reste von roter Tinte, zwischen dem zweiten und dritten Abreibungen; durchgehen rubriziert und die wenigen Initialen koloriert; starker Wurmfrass",
           "url": null,
           "label": "P65_shows_visual_item"
         }
